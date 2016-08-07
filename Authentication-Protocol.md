@@ -103,7 +103,7 @@ Pointers to code in the reference implementation of the Vanadium APIs:
 - Session encryption is encapsulated in the
   [`ControlCipher`](https://vanadium.googlesource.com/release.go.x.ref/+/master/runtime/internal/flow/crypto/control_cipher.go)
   interface
-- [NaCl/box implementation](https://vanadium.googlesource.com/release.go.x.ref/+/master/runtime/internal/flow/crypto/box_cipher.go) of the interface)
+- [NaCl/box implementation](https://vanadium.googlesource.com/release.go.x.ref/+/master/runtime/internal/flow/crypto/box_cipher.go) of the `ControlCipher` interface
 - The authentication protocol is implemented by the `dialHandshake` and
   `acceptHandshake` functions in
   [`v.io/x/ref/runtime/internal/flow/auth/conn.go`](https://vanadium.googlesource.com/release.go.x.ref/+/master/runtime/internal/flow/conn/auth.go)
