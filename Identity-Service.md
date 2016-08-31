@@ -98,7 +98,7 @@ Route                   |Purpose
 `/google/bless`         | Receive application-blessing requests
 
 The blessing service is a Vanadium RPC service reachable via the name
-`/ns.dev.v.io:8101/identity/dev.v.io/u/google` and presents the [`MacaroonBlesser`](https://github.com/vanadium/go.ref/blob/master/services/identity/identity.vdl) interface:
+`/ns.dev.v.io:8101/identity/dev.v.io/u/google` and presents the [`MacaroonBlesser`](https://github.com/vanadium/core/blob/master/go/src/v.io/x/ref/services/identity/identity.vdl) interface:
 ```
 type MacaroonBlesser interface {
   // Bless uses the provided macaroon (which contains email and caveats)
@@ -253,25 +253,25 @@ and looks it up in the database. If the database suggests that blessing should
 be revoked, it refuses to issue a discharge.
 
 This is implemented in
-[services/identity/internal/revocation](https://github.com/vanadium/go.ref/tree/master/services/identity/internal/revocation).
+[services/identity/internal/revocation](https://github.com/vanadium/core/tree/master/go/src/v.io/x/ref/services/identity/internal/revocation).
 
 Revocation can be triggered by clicking buttons on https://dev.v.io/auth/google/listblessings.
 
 
-[`identityd`]: https://github.com/vanadium/go.ref/tree/master/services/identity/identityd
+[`identityd`]: https://github.com/vanadium/core/tree/master/go/src/v.io/x/ref/services/identity/identityd
 [blessing]: https://github.com/vanadium/core/wiki/Glossary#blessing
 [discharge]: https://github.com/vanadium/core/wiki/Glossary#discharge
 [OAuth2]: http://oauth.net/2/
 [caveat]: https://github.com/vanadium/core/wiki/Glossary#caveat
 [HMAC]: http://en.wikipedia.org/wiki/Hash-based_message_authentication_code
-[`principal`]: https://github.com/vanadium/go.ref/tree/master/cmd/principal
+[`principal`]: https://github.com/vanadium/core/tree/master/go/src/v.io/x/ref/cmd/principal
 [web service flow]: https://developers.google.com/accounts/docs/OAuth2WebServer
 [blessing root]: https://github.com/vanadium/core/wiki/Glossary#blessing-root
 [authentication protocol]: /designdocs/authentication.html
-[_Expiry_]: https://github.com/vanadium/go.v23/blob/master/security/caveat.vdl
-[_Method_]: https://github.com/vanadium/go.v23/blob/master/security/caveat.vdl
-[_PeerBlessings_]: https://github.com/vanadium/go.v23/blob/master/security/caveat.vdl
-[_Revocation_]: https://github.com/vanadium/go.ref/tree/master/services/identity/internal/revocation
-[discharge service]: https://github.com/vanadium/go.ref/blob/master/services/discharger/discharger.vdl
+[_Expiry_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
+[_Method_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
+[_PeerBlessings_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
+[_Revocation_]: https://github.com/vanadium/core/tree/master/go/src/v.io/x/ref/services/identity/internal/revocation
+[discharge service]: https://github.com/vanadium/core/blob/master/go/src/v.io/x/ref/services/discharger/discharger.vdl
 [tokeninfo]: https://developers.google.com/identity/protocols/OAuth2UserAgent#validatetoken
 [macaroons-paper]: http://research.google.com/pubs/archive/41892.pdf
