@@ -157,7 +157,7 @@ Steps 5 and 6 exchange that macaroon for a user-blessing.
       the OAuth2 client-secret.
     - Displays a form for selecting caveats to be added to the blessing that
       will ultimately be provided to the [`principal`] tool started in step 1.
-      Embedded in this form is `formstate = Macaroon<sub>k</sub>(toolURI + toolState + toolPublicKey + email + serverCookie)`.
+      Embedded in this form is <code>formstate = Macaroon<sub>k</sub>(toolURI + toolState + toolPublicKey + email + serverCookie)</code>.
 
 4. When the user submits the form rendered in step 3, the browser sends the form
    contents to `https://dev.v.io/auth/google/sendmacaroon` which performs the
