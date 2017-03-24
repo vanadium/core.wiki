@@ -13,7 +13,7 @@ The main reason to use VDL is to define the wire format between different compon
 VDL defines its own type and value system, with well-defined semantics.  The VOM (Vanadium Object Marshalling) protocol defines mappings from values of every VDL type to a wire format.  The combination of VDL and VOM enables a simple yet powerful mechanism to specify wire protocols.
 
 ## Specify the API
-Once a common wire format has been established between components, we need an API to access the functionality in our desired programming environment.  E.g. an Android Java frontend that needs to invoke methods on a Go backend needs a standard way to access that functionality.
+Once a common wire format has been established between components, we need an API to access the functionality in our desired programming environment.  For example, an Android Java frontend that needs to invoke methods on a Go backend needs a standard way to access that functionality.
 
 APIs are specified by compiling VDL to your target environment.  The VDL compiler converts VDL concepts into idiomatic native constructs in your target environment.
 
