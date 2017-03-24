@@ -436,25 +436,25 @@ map -> struct          Only if fields with matching keys
 # Evaluation and definition
 Named constants are defined using the const keyword.  Named consts and method tags are fully evaluated to a final value.  Intermediate results of const expressions may remain untyped, but final const values must be typed.  This restriction ensures const expression evaluation always occurs within the VDL compiler, and all generated code uses identical const values.  Otherwise we'd be at the mercy of the compilers / interpreters for the generated languages, which has a wide variance in expression evaluation semantics.
 ```
-ConstDef  = "const" ConstSpec
-          | "const" "(" [ ConstSpec {";" ConstSpec} [";"] ] ")"
-ConstSpec = ConstName "=" ConstExpr
-ConstName = identifier
-ConstExpr = UnaryExpr | ConstExpr binary_op ConstExpr
-UnaryExpr = PrimaryExpr | unary_op UnaryExpr
+ConstDef    = "const" ConstSpec
+            | "const" "(" [ ConstSpec {";" ConstSpec} [";"] ] ")"
+ConstSpec   = ConstName "=" ConstExpr
+ConstName   = identifier
+ConstExpr   = UnaryExpr | ConstExpr binary_op ConstExpr
+UnaryExpr   = PrimaryExpr | unary_op UnaryExpr
 PrimaryExpr = NameRef
             | NameRef "(" ConstExpr ")"
             | "(" ConstExpr ")"
             | PrimaryExpr "." identifier
             | "typeobject" "(" TypeExpr ")"
             | string_lit | integer_lit | rational_lit | imaginary_lit | CompLit
-binary_op  = "||" | "&&" | "==" | "!=" | "<" | "<=" | ">" | ">=" |
-             "+"  | "-"  | "*"  | "/"  | "%" | "|"  | "&" | "^"  | "<<" | ">>"
-unary_op   = "!"  | "+"  | "-"  | "^"
-CompLit   = [TypeExpr] "{" [ KVLit {"," KVLit} [","] ] "}"
-KVLit     = [KLit ":"] VLit
-KLit      = ConstExpr
-VLit      = ConstExpr | CompLit
+binary_op   = "||" | "&&" | "==" | "!=" | "<" | "<=" | ">" | ">=" |
+              "+"  | "-"  | "*"  | "/"  | "%" | "|"  | "&" | "^"  | "<<" | ">>"
+unary_op    = "!"  | "+"  | "-"  | "^"
+CompLit     = [TypeExpr] "{" [ KVLit {"," KVLit} [","] ] "}"
+KVLit       = [KLit ":"] VLit
+KLit        = ConstExpr
+VLit        = ConstExpr | CompLit
 ```
 Examples of const definitions:
 ```
