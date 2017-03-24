@@ -18,7 +18,7 @@ Once a common wire format has been established between components, we need an AP
 APIs are specified by compiling VDL to your target environment.  The VDL compiler converts VDL concepts into idiomatic native constructs in your target environment.
 
 ## Usage is optional
-The last goal is to ensure the usage of VDL is optional.  Users have a choice to forgo VDL if it doesn't adequately benefit their usage scenario.  E.g. two Android Java components may choose to communicate directly as full-fledged Vanadium components, without using VDL at all.
+The last goal is to ensure the usage of VDL is optional.  Users have a choice to forgo VDL if it doesn't adequately benefit their usage scenario.  For example, two Android Java components may choose to communicate directly as full-fledged Vanadium components, without using VDL at all.
 
 # Syntax
 The VDL syntax is based on the Go language, which has a compact and regular grammar.
