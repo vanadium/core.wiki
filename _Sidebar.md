@@ -9,5 +9,7 @@
   - [[Identity Service]]
   - [[VDL Specification]]
   - [[VOM Specification]]
+- Patterns
+  - [[Stream iterator]]
 - [[HOWTOs]]
 - [[Glossary]]
