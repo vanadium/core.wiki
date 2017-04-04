@@ -1,5 +1,3 @@
-# Stream iterator
-
 There are many ways to do iteration in Go.  Rather than leaving it to each developer to make the decision, this page describes a concrete solution for the stream iterator, _the case when it is difficult or impossible to know the number of objects that the iterator will return_.  Suitable examples for this include the records in a file and streaming RPCs.  The solution has a single blocking call and allows for cancellation.  Because Go does not support generics, we only define conventions rather than Go interfaces.
 
 Example client:
