@@ -110,7 +110,7 @@ The downside of not using a Go interface is that we can't compose iterators or p
 
 ## Drawbacks
 
-The stream iterator can be used for in-memory data structures, but it is not the most convenient for the iterator implementer.  Specifically, it is natural for the iterator to start at the first element instead of starting in the "needs to call Advance()" state as required by the Stream style.  Additionally, error handling and cancellation are very likely unnecessary for in-memory data structures.  All of this means a bunch of extra work for the implementer and a heavyweight API for the client.  At the same time, we might want to support extra features for in-memory data structures such as concurrent modification or reverse iteration.  The Steam style does not work well for these features.
+The stream iterator can be used for in-memory data structures, but it is not the most convenient for the iterator implementer.  Specifically, it is natural for the iterator to start at the first element instead of starting in the "needs to call `Advance()`" state as required by the Stream style.  Additionally, error handling and cancellation are very likely unnecessary for in-memory data structures.  All of this means a bunch of extra work for the implementer and a heavyweight API for the client.  At the same time, we might want to support extra features for in-memory data structures such as concurrent modification or reverse iteration.  The Steam style does not work well for these features.
 
 ## Alternatives
 
