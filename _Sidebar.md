@@ -10,6 +10,6 @@
   - [[VDL Specification]]
   - [[VOM Specification]]
 - Patterns
-  - [[Stream iterator]]
+  - [[Stream Iterator]]
 - [[HOWTOs]]
 - [[Glossary]]
