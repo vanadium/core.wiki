@@ -116,7 +116,7 @@ The stream iterator can be used for in-memory data structures, but it is not the
 
 ### Channels
 
-Channels work with Go's range builtin, so they are convenient for the client.  Unfortunately, cancellation requires a second channel and a bunch of boilerplate code that can't be shared across iterator implementations.  Error handling requires either a third channel or a mutex—even more boilerplate that can't be shared.  On top of being much harder for the implementer, channels are 25-50x slower than plain iterators (see the Evaluation section from [A Survey of Iterator (or Generator) Patterns in golang](https://ewencp.org/blog/golang-iterators/)).
+Channels work with Go's range builtin, so they are convenient for the client.  Unfortunately, cancellation requires a second channel and a bunch of boilerplate code that can't be shared across iterator implementations.  Error handling requires either a third channel or a mutex—even more boilerplate that can't be shared.  On top of being much harder for the implementer, channels are 25–50x slower than plain iterators (see the Evaluation section from [A Survey of Iterator (or Generator) Patterns in golang](https://ewencp.org/blog/golang-iterators/)).
 
 ### Callbacks
 
