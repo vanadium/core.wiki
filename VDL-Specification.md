@@ -112,7 +112,7 @@ type Status struct {
 }
 
 // Enum types have no mapping to numeric values.
-type Algorithm enum {Sieve;Elliptic}
+type Algorithm enum {Sieve; Elliptic}
 
 // Constants of any type may be expressed.
 const UnknownStatus = Status{Wall: -1, Cpu: -1, Alg: Sieve}
