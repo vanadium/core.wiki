@@ -46,8 +46,8 @@ type Stream interface {
   // underlying collection of elements changes while iteration is 
   // in progress.  If <DataProvider> supports concurrent 
   // modification, it should document its behavior.
-
   Value() <DataProviderType>
+
   // Err returns a non-nil error iff the stream encountered
   // any errors.  Err does not block.  Err should be called
   // after Advance returns false (i.e. after the for-loop
