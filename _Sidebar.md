@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Motivation]]
 - [[Install]]
 - Concepts
   - [[RPC System]]
