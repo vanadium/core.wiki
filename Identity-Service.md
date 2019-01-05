@@ -18,11 +18,11 @@ address. Blessings issued by this service are of two kinds:
   namespaced under the application identified in the request, and is of the form
   `dev.v.io:o:<appid>:<email>`. The
   application identifier and email address are obtained using OAuth2. Specifically,
-  the applicaiton identifier is the `audience` field in the token's
-  decription. For example, if  `alice@university.edu` is the email
+  the application identifier is the `audience` field in the token's
+  description. For example, if  `alice@university.edu` is the email
   address obtained for the user and `xyz123` is an identifier for the requesting
   application then the issued blessing has the name `dev.v.io:o:xyz123:alice@university.edu`.
-  An application-blessing is relatively less priveleged than a user-blessing as it
+  An application-blessing is relatively less privileged than a user-blessing as it
   does not allow the principal to arbitrarily act on behalf of the user.
 
 Broadly, the identity service has three main components:
@@ -52,7 +52,7 @@ user-blessings are quite powerful, it is important to limit their scope
 using caveats. This complicates the flow for obtaining these blessings
 and involves a sequence of interactions with the authentication service
 and the Vanadium blessing service. In order to save users from interacting
-with multiple services and exchanging credentials betweeen them, we also
+with multiple services and exchanging credentials between them, we also
 provide a command-line tool - [`principal`] - that carries out the work of
 communicating with the services and obtaining a user-blessing for the
 principal that the tool is running as.
