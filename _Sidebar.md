@@ -5,6 +5,7 @@
   - [[RPC System]]
   - [[Naming]]
   - [[Security]]
+  - [[Device Management]]
 - Design Docs
   - [[Authentication Protocol]]
   - [[Identity Service]]
