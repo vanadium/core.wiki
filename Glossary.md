@@ -256,7 +256,7 @@ Since the mount point is itself an object (on which the `Mount`
 mount points. This allows for the creation of a hierarchy of names, a
 [namespace](#namespace) of objects.
 
-See also: [Naming Concepts][naming-concepts].
+See also: [Naming Concepts].
 
 ## Namespace
 
@@ -281,7 +281,7 @@ For example, the object name `alice/calendar/today` might _resolve_ to the
 object might export methods `AddAppointment` and `RemoveAppointment`, which are
 invoked to manage Alice's calendar.
 
-See also: [Naming Concepts][naming-concepts].
+See also: [Naming Concepts].
 
 ## Permissions
 
@@ -315,7 +315,7 @@ an API based on function calls. The caller of an RPC is known as the
 [server](#server).  Clients invoke methods implemented on the server, which is
 identified by its [object name](#object-name).
 
-See also: [RPC concepts][rpc-concepts].
+See also: [RPC System].
 
 ## Self-blessing
 
@@ -387,7 +387,7 @@ of methods that can be invoked via an [RPC](#remote-procedure-call-rpc-), their
 arguments and return types.  These interfaces are described in `.vdl` files. The
 `vdl` command-line tool generates language-specific interfaces for these APIs.
 
-See also: [VDL specification][vdl-spec].
+See also: [VDL Specification].
 
 ## Vanadium Object Marshaling (VOM)
 
@@ -395,7 +395,7 @@ VOM is the data serialization format used in Vanadium.  It enables the
 encoding and decoding of typed values across different programming languages,
 e.g.m Go and Java.
 
-See also: [VOM specification][vom-spec].
+See also: [VOM Specification].
 
 # Index
 
@@ -429,13 +429,13 @@ See also: [VOM specification][vom-spec].
 [Vanadium Object Marshaling (VOM)](#vanadium-object-marshaling-(vom))  
 
 
-[naming-concepts]: /concepts/naming.html
-[rpc-concepts]: /concepts/rpc.html
-[vdl-spec]: /designdocs/vdl-spec.html
-[vom-spec]: /designdocs/vom-spec.html
+[Naming Concepts]: https://github.com/vanadium/core/wiki/Naming
+[RPC System]: https://github.com/vanadium/core/wiki/RPC-System
+[Security Concepts]: https://github.com/vanadium/core/wiki/Security
+[VDL Specification]: https://github.com/vanadium/core/wiki/VDL-Specification
+[VOM Specification]: https://github.com/vanadium/core/wiki/VOM-Specification
 [gob]: http://golang.org/pkg/encoding/gob/
 [key pair]: http://en.wikipedia.org/wiki/Public-key_cryptography
 [certificate forging]: https://www.linshunghuang.com/papers/mitm.pdf
 [ssh-agent]: http://en.wikipedia.org/wiki/Ssh-agent
 [vanadium-element]: http://en.wikipedia.org/wiki/Vanadium
-[Security Concepts]: /concepts/security.html
