@@ -87,7 +87,7 @@ using [Identity-Based Encryption] \(IBE\).
 An IBE scheme requires a trusted root authority for extracting and handing out
 _identity secret keys_ corresponding to the blessing names possessed by principals.
 Such trusted root authorities may coincide with [blessing roots] in the Vanadium setting.
-For example, the principal Alice could be an IBE root as well as a blesing roots that
+For example, the principal Alice could be an IBE root as well as a blessing roots that
 issues a blessing and an identity secret key for the name `Alice:Device:TV` to its
 television set.
 
@@ -136,12 +136,12 @@ Pointers to code in the reference implementation of the Vanadium APIs:
   they are not directly connected.
 
   This session binding technique is inspired by Dirk Balfanz and Ryan Hamilton's
-  [channel ids] proposal.
+  [Channel IDs] proposal.
 
 - *Did you consider using TLS instead of NaCl/box?*
 
   Initially, TLS 1.2 was used instead of NaCl/box to establish the encrypted
-  sesssion. However, only a stripped down version was needed (since TLS was used
+  session. However, only a stripped down version was needed (since TLS was used
   only for establishing an encrypted session, not for authentication via
   exchange of blessings) and the libraries being used made this more
   heavy-weight than NaCl/box. For example, using TLS 1.2 required 3 round-trips to
