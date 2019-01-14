@@ -98,7 +98,7 @@ Route                   |Purpose
 `/google/bless`         | Receive application-blessing requests
 
 The blessing service is a Vanadium RPC service reachable via the name
-`/ns.dev.v.io:8101/identity/dev.v.io/u/google` and presents the [`MacaroonBlesser`](https://github.com/vanadium/core/blob/master/go/src/v.io/x/ref/services/identity/identity.vdl) interface:
+`/ns.dev.v.io:8101/identity/dev.v.io/u/google` and presents the [`MacaroonBlesser`](https://github.com/vanadium/core/blob/master/x/ref/services/identity/identity.vdl) interface:
 ```
 type MacaroonBlesser interface {
   // Bless uses the provided macaroon (which contains email and caveats)
