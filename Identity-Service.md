@@ -268,10 +268,10 @@ Revocation can be triggered by clicking buttons on https://dev.v.io/auth/google/
 [web service flow]: https://developers.google.com/accounts/docs/OAuth2WebServer
 [blessing root]: https://github.com/vanadium/core/wiki/Glossary#blessing-root
 [authentication protocol]: /designdocs/authentication.html
-[_Expiry_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
-[_Method_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
-[_PeerBlessings_]: https://github.com/vanadium/core/blob/master/go/src/v.io/v23/security/caveat.vdl
-[_Revocation_]: https://github.com/vanadium/core/tree/master/go/src/v.io/x/ref/services/identity/internal/revocation
-[discharge service]: https://github.com/vanadium/core/blob/master/go/src/v.io/x/ref/services/discharger/discharger.vdl
+[_Expiry_]: https://github.com/vanadium/core/blob/master/v23/security/caveat.vdl
+[_Method_]: https://github.com/vanadium/core/blob/master/v23/security/caveat.vdl
+[_PeerBlessings_]: https://github.com/vanadium/core/blob/master/v23/security/caveat.vdl
+[_Revocation_]: https://github.com/vanadium/core/blob/master/x/ref/services/identity/internal/revocation/caveat.vdl
+[discharge service]: https://github.com/vanadium/core/blob/master/x/ref/services/discharger/discharger.vdl
 [tokeninfo]: https://developers.google.com/identity/protocols/OAuth2UserAgent#validatetoken
 [macaroons-paper]: http://research.google.com/pubs/archive/41892.pdf
