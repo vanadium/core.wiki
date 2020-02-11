@@ -9,7 +9,7 @@ I plan to spend more time working on vanadium in the near future. My goals for t
   5. cleanup command line arguments so that other flag/cmdline packages can be used with libraries, implies
 refactoring the current v23.Init API and implementation. For example, it should only be needed when running an
 RPC service or client.
-  6. rework the inconsistent and noisy apilog godepcop generated logging, by reanimating gologcop currently in the [go.devtools](https://github.com/vanadium-archive/go.devtools] repo, regenerating all of the calls to the current/new API structure and making it easier to avoid noisy logging. The noise is particularly annoying for naming related invocations which are recursive.
+  6. rework the inconsistent and noisy apilog godepcop generated logging, by reanimating gologcop currently in the [go.devtools](https://github.com/vanadium-archive/go.devtools) repo, regenerating all of the calls to the current/new API structure and making it easier to avoid noisy logging. The noise is particularly annoying for naming related invocations which are recursive.
   7. use ssh-agent extensions instead of the current v23 agent, get rid of the agent code.
   8. use contemporary linting such as goreportcard.com
 * Refocus vanadium core and go.lib on cloud-based distributed applications, this implies de-prioritizing mobile and to some extent embedded/IoT uses. Including but not limited to:
