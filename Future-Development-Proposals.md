@@ -22,4 +22,5 @@ the latter can be used separately from the first. This may result in the securit
 to a separate go module (fortunately this is now trivial). I have other projects that I'd like to use the
 security packages for.
 * Look at running publicly available mounttable and logind for developers to use - this is one reason I want to trim everything down to the smallest footprint possible since I'll be paying to run this service!
+* Update the website to reflect all of this.
 
