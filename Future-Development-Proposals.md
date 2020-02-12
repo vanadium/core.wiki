@@ -13,7 +13,7 @@ RPC service or client.
   7. use ssh-agent extensions instead of the current v23 agent, get rid of the agent code.
   8. use contemporary linting such as goreportcard.com
 * Refocus vanadium core and go.lib on cloud-based distributed applications, this implies de-prioritizing mobile and to some extent embedded/IoT uses. Including but not limited to:
-  1. removing java and swift support
+  1. removing java and swift support and move them to separate repos
   2. removing syncbase and associated packages
   3. moving all services other than the mounttable out of core.
   4. get rid of the life cycle management and subprocess management services, libraries and internal complexity
